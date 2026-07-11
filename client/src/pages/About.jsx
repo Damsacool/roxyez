@@ -72,7 +72,7 @@ export default function About() {
               <div className="relative w-72 h-72 md:w-80 md:h-80">
                 <div className="w-full h-full rounded-full overflow-hidden border-4 border-yellow-500 shadow-2xl">
                   <img
-                    src="https://media.licdn.com/dms/image/v2/D4E03AQGEnpcQmFgBTw/profile-displayphoto-scale_400_400/B4EZ0qwGRqJcAo-/0/1774538745914?e=1783555200&v=beta&t=zLIuYDoNbWwvYPbiCvntj78hUAwGTUSptgh1LE69lHE"
+                    src="https://res.cloudinary.com/dfcz0v0yi/image/upload/v1783746730/roxyez/dqj513mbswrqmmyjhzp6.png"
                     alt="Prof. Roxanna Ezenekwe"
                     className="w-full h-full object-cover object-top"
                   />
