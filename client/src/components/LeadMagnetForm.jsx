@@ -47,7 +47,7 @@ export default function LeadMagnetForm() {
                   {magnet.title}
                 </h2>
                 {magnet.description && (
-                  <p className="text-gray-400 leading-relaxed max-w-xl mx-auto">
+                  <p className="text-gray-400 leading-relaxed max-w-xl mx-auto text-sm md:text-base px-2">
                     {magnet.description}
                   </p>
                 )}
