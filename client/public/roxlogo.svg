@@ -1,0 +1,31 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <title>RE ROXYEZ</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&amp;display=swap');
+    </style>
+  </defs>
+
+  <text
+    x="-4"
+    y="130"
+    font-family="'Playfair Display', Georgia, serif"
+    font-size="135"
+    font-weight="900"
+    fill="#C9A96E"
+    letter-spacing="-3"
+  >RE</text>
+
+  <rect x="0" y="142" width="200" height="52" rx="7" fill="#C9A96E"/>
+  <text
+    x="100"
+    y="177"
+    font-family="'Arial Black', Arial, sans-serif"
+    font-size="21"
+    font-weight="900"
+    fill="#1a1a1a"
+    text-anchor="middle"
+    letter-spacing="5"
+  >ROXYEZ</text>
+
+</svg>
