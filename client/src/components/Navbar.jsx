@@ -32,26 +32,11 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
 
         <Link to="/" className="flex items-center">
-          <svg width="180" height="60" viewBox="0 0 240 80" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="36" cy="40" r="30" stroke="#C9A96E" fill="none" strokeWidth="1.2"/>
-            <circle cx="36" cy="40" r="23" stroke="#C9A96E" fill="none" strokeWidth="0.6" strokeDasharray="3 2"/>
-            <polygon points="36,18 52,25 36,32 20,25" fill="#C9A96E"/>
-            <line x1="36" y1="32" x2="36" y2="43" stroke="#C9A96E" strokeWidth="1.5" strokeLinecap="round"/>
-            <line x1="49" y1="25" x2="49" y2="36" stroke="#C9A96E" strokeWidth="1.2" strokeLinecap="round"/>
-            <circle cx="49" cy="38" r="2" fill="#C9A96E"/>
-            <path d="M22,47 Q36,43 36,47 Q36,43 50,47 L50,60 Q36,57 36,60 Q36,57 22,60 Z" fill="#C9A96E"/>
-            <line x1="36" y1="43" x2="36" y2="60" stroke="white" strokeWidth="0.8" strokeLinecap="round"/>
-            <line x1="25" y1="51" x2="34" y2="50" stroke="white" strokeWidth="0.6" strokeLinecap="round"/>
-            <line x1="25" y1="54" x2="34" y2="53" stroke="white" strokeWidth="0.6" strokeLinecap="round"/>
-            <line x1="38" y1="50" x2="47" y2="51" stroke="white" strokeWidth="0.6" strokeLinecap="round"/>
-            <line x1="38" y1="53" x2="47" y2="54" stroke="white" strokeWidth="0.6" strokeLinecap="round"/>
-            <line x1="74" y1="12" x2="74" y2="68" stroke="#C9A96E" strokeWidth="0.8"/>
-            <text x="82" y="26" fontFamily="Georgia, serif" fontSize="7" letterSpacing="3" fill="#C9A96E">PROF.</text>
-            <text x="80" y="48" fontFamily="Georgia, serif" fontSize="20" className="fill-gray-900 dark:fill-white" fontWeight="700" letterSpacing="0.5">Roxanna</text>
-            <text x="81" y="60" fontFamily="Georgia, serif" fontSize="9" fill="#C9A96E" letterSpacing="2.5">EZENEKWE</text>
-            <line x1="81" y1="65" x2="238" y2="65" stroke="#C9A96E" strokeWidth="0.5"/>
-            <text x="81" y="74" fontFamily="Georgia, serif" fontSize="5.5" letterSpacing="2" fill="#888888">EDUCATOR · AUTHOR · ENTREPRENEUR</text>
-          </svg>
+          <img
+            src="/roxlogo.svg"
+            alt="RoxyEZ"
+            className="h-12 w-auto"
+            />
         </Link>
 
         <ul className="hidden md:flex items-center gap-8">

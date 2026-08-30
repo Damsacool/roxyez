@@ -31,9 +31,9 @@ export default function Footer() {
           <div className="flex flex-col gap-4">
             <div className="-ml-2">
               <img
-                src="/logo.svg"
-                alt="Prof. Roxanna Ezenekwe"
-                className="h-12 w-auto brightness-0 invert"
+                src="/roxlogo.svg"
+                alt="RoxyEZ"
+                className="h-12 w-auto"
               />
             </div>
             <p className="text-sm leading-relaxed">
