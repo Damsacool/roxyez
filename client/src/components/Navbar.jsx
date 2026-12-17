@@ -54,6 +54,14 @@ export default function Navbar() {
               </Link>
             </li>
           ))}
+          <li>
+            <a
+              href="https://roxyezacademy.com/shop/"
+              className="text-sm font-bold tracking-wide transition-colors duration-200 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+            >
+              Shop My Products
+            </a>
+          </li>
         </ul>
 
         <div className="hidden md:flex items-center gap-4">
@@ -105,6 +113,12 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
+          <a
+            href="https://roxyezacademy.com/shop/"
+            className="text-sm font-bold text-gray-700 dark:text-gray-400"
+          >
+            Shop My Products
+          </a>
           <div className="flex items-center gap-4">
             
             <Link
