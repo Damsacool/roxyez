@@ -10,6 +10,38 @@ const navLinks = [
   { name: "Contact", path: "/contact" },
 ]
 
+function ThemeToggle({ dark, onToggle }) {
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      className="w-10 h-10 rounded-full border border-gray-200 dark:border-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:border-yellow-500 hover:text-yellow-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500 transition-colors duration-200"
+      aria-label={`Switch to ${dark ? "light" : "dark"} mode`}
+      aria-pressed={dark}
+    >
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-5 w-5"
+      >
+        {dark ? (
+          <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />
+        ) : (
+          <>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+          </>
+        )}
+      </svg>
+    </button>
+  )
+}
+
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [dark, setDark] = useState(() => localStorage.getItem("theme") === "dark")
@@ -54,16 +86,18 @@ export default function Navbar() {
               </Link>
             </li>
           ))}
+          <li>
+            <a
+              href="https://roxyezacademy.com/shop/"
+              className="text-sm font-bold tracking-wide transition-colors duration-200 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+            >
+              Shop My Products
+            </a>
+          </li>
         </ul>
 
         <div className="hidden md:flex items-center gap-4">
-          <button
-            onClick={() => setDark(!dark)}
-            className="w-9 h-9 rounded-full border border-gray-200 dark:border-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:border-yellow-500 hover:text-yellow-500 transition-colors duration-200"
-            aria-label="Toggle dark mode"
-          >
-            {dark ? "☀" : "☾"}
-          </button>
+          <ThemeToggle dark={dark} onToggle={() => setDark(!dark)} />
           <Link
             to="/contact"
             className="bg-gray-900 dark:bg-yellow-500 text-white dark:text-gray-950 text-sm px-5 py-2.5 rounded-full hover:bg-yellow-600 dark:hover:bg-yellow-400 transition-colors duration-200"
@@ -73,16 +107,12 @@ export default function Navbar() {
         </div>
 
         <div className="md:hidden flex items-center gap-3">
-          <button
-            onClick={() => setDark(!dark)}
-            className="w-9 h-9 rounded-full border border-gray-200 dark:border-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:border-yellow-500 hover:text-yellow-500 transition-colors duration-200"
-            aria-label="Toggle dark mode"
-          >
-            {dark ? "☀" : "☾"}
-          </button>
+          <ThemeToggle dark={dark} onToggle={() => setDark(!dark)} />
           <button
             onClick={() => setMenuOpen(!menuOpen)}
             className="flex flex-col gap-1.5 p-2"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
           >
             <span className={`block w-6 h-0.5 bg-gray-900 dark:bg-white transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
             <span className={`block w-6 h-0.5 bg-gray-900 dark:bg-white transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`} />
@@ -105,6 +135,12 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
+          <a
+            href="https://roxyezacademy.com/shop/"
+            className="text-sm font-bold text-gray-700 dark:text-gray-400"
+          >
+            Shop My Products
+          </a>
           <div className="flex items-center gap-4">
             
             <Link

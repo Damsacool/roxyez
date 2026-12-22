@@ -33,7 +33,7 @@ export default function Contact() {
   }
 
   return (
-    <div className="bg-white">
+    <div className="bg-white dark:bg-gray-950">
 
       {/* HERO */}
       <section className="bg-gray-950 py-24">
@@ -64,9 +64,9 @@ export default function Contact() {
           {/* Form */}
           <Animate type="fadeRight">
             {success ? (
-              <div className="bg-gray-50 rounded-2xl p-10 flex flex-col gap-4 items-start">
-                <h3 className="text-2xl font-bold text-gray-900">Message received.</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">
+              <div className="bg-gray-50 dark:bg-gray-900 rounded-2xl p-10 flex flex-col gap-4 items-start">
+                <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Message received.</h3>
+                <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
                   Thank you for reaching out. You will hear back within 24 hours.
                 </p>
                 <button
@@ -84,7 +84,7 @@ export default function Contact() {
                   { name: "phone", label: "Phone Number (optional)", type: "text", required: false },
                 ].map((field) => (
                   <div key={field.name} className="flex flex-col gap-1.5">
-                    <label className="text-xs text-gray-500 uppercase tracking-widest">
+                    <label className="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-widest">
                       {field.label}
                     </label>
                     <input
@@ -93,13 +93,13 @@ export default function Contact() {
                       value={form[field.name]}
                       onChange={handleChange}
                       required={field.required}
-                      className="border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 focus:outline-none focus:border-yellow-500 transition-colors"
+                      className="border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 rounded-xl px-4 py-3 text-sm text-gray-900 dark:text-white focus:outline-none focus:border-yellow-500 transition-colors"
                     />
                   </div>
                 ))}
 
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-xs text-gray-500 uppercase tracking-widest">
+                  <label className="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-widest">
                     Message
                   </label>
                   <textarea
@@ -108,7 +108,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 focus:outline-none focus:border-yellow-500 transition-colors resize-none"
+                    className="border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 rounded-xl px-4 py-3 text-sm text-gray-900 dark:text-white focus:outline-none focus:border-yellow-500 transition-colors resize-none"
                   />
                 </div>
 
@@ -119,7 +119,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="bg-gray-900 text-white font-semibold px-8 py-3.5 rounded-full hover:bg-yellow-500 hover:text-gray-950 transition-colors duration-200 text-sm disabled:opacity-50"
+                  className="bg-gray-900 dark:bg-yellow-500 text-white dark:text-gray-950 font-semibold px-8 py-3.5 rounded-full hover:bg-yellow-500 dark:hover:bg-yellow-400 hover:text-gray-950 transition-colors duration-200 text-sm disabled:opacity-50"
                 >
                   {loading ? "Sending..." : "Send Message"}
                 </button>
@@ -134,7 +134,7 @@ export default function Contact() {
                 <p className="text-xs text-gray-400 uppercase tracking-widest">Email</p>
                 <a
                   href="mailto:roxy@roxannaezenekwe600.com"
-                  className="text-gray-900 font-medium text-sm hover:text-yellow-600 transition-colors"
+                  className="text-gray-900 dark:text-white font-medium text-sm hover:text-yellow-600 transition-colors"
                 >
                   roxy@roxannaezenekwe600.com
                 </a>
@@ -149,7 +149,7 @@ export default function Contact() {
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm text-gray-500 hover:text-yellow-600 transition-colors"
+                      className="text-sm text-gray-500 dark:text-gray-400 hover:text-yellow-600 transition-colors"
                     >
                       {link.name}
                     </a>
@@ -163,7 +163,7 @@ export default function Contact() {
                       href={s.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm text-gray-500 hover:text-yellow-600 transition-colors"
+                      className="text-sm text-gray-500 dark:text-gray-400 hover:text-yellow-600 transition-colors"
                     >
                       {s.name}
                     </a>
@@ -172,8 +172,8 @@ export default function Contact() {
               </div>
 
               <div className="flex flex-col gap-3">
-                <p className="text-xs text-gray-400 uppercase tracking-widest">Response Time</p>
-                <p className="text-sm text-gray-500">Within 24 hours on business days.</p>
+                <p className="text-xs text-gray-400 dark:text-gray-500 uppercase tracking-widest">Response Time</p>
+                <p className="text-sm text-gray-500 dark:text-gray-400">Within 24 hours on business days.</p>
               </div>
             </div>
           </Animate>
